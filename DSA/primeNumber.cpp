@@ -7,14 +7,21 @@ int main(){
   int i=2;
   while (i<=number-1)
   {
-    if (number%i !=0)
+    if (number%i ==0)
     {
-        i+=1;
-    }
+      cout<<"non prime";
+      i +=1;
+      return 0;
+    }else{
+      i +=1;
     
     
-}
-cout<<"the "<<number<<" is prime...";
+  }
+  
+};
+
+cout<<"the is prime...";
+return 0;
   
    
 
