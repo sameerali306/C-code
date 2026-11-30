@@ -16,6 +16,8 @@ int main(){
     student s1;
     s1.setmarks(60);
 
-    cout<<s1.getMarks();
+    cout<<s1.getMarks(
+        
+    );
     
 } // namespace std;
